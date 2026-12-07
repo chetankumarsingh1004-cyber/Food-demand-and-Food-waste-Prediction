@@ -1,0 +1,5 @@
+python
+flask
+numpy
+pandas
+jupyter notebook

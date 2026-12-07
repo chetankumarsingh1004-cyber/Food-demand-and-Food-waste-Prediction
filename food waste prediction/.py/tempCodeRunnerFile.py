@@ -1,0 +1,2 @@
+num_attribs = ['day_of_week','expected_people','food_prepared','previous_day_consumption','avg_consumption_last_7_days','temperature_c','holiday','special_event','predicted_demand','day_of_month','month','week_of_year']
+cat_attribs = ['meal_type','menu']
