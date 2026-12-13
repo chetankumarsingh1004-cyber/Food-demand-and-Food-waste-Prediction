@@ -43,7 +43,7 @@ Chetan Kumar Singh
 
 B.Tech – Artificial Intelligence and Data Science
 
-GitHub: [chetankumarsingh-cyber](https://github.com/chetankumarsingh-cyber)
+GitHub: https://github.com/chetankumarsingh1004-cyber/Food-demand-and-Food-waste-Prediction
 
 ---
 
